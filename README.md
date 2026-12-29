@@ -21,11 +21,10 @@ Os pacotes contêm somente o driver de Wi-Fi. O Bluetooth usa outro driver.
 
 ## Baixar
 
-Clique em **Code > Download ZIP** e extraia, ou:
+Baixe o ZIP da versão desejada em [**Releases**](https://github.com/silasdouglas/driver-wifi-mt7922-rz616-windows/releases):
 
-```
-git clone https://github.com/silasdouglas/driver-wifi-mt7922-rz616-windows.git
-```
+- [wifi-mt7922-rz616-3.6.0.1441.zip](https://github.com/silasdouglas/driver-wifi-mt7922-rz616-windows/releases/download/v3.6.0.1441/wifi-mt7922-rz616-3.6.0.1441.zip)
+- [wifi-mt7922-rz616-3.7.0.1476.zip](https://github.com/silasdouglas/driver-wifi-mt7922-rz616-windows/releases/download/v3.7.0.1476/wifi-mt7922-rz616-3.7.0.1476.zip)
 
 Sem Wi-Fi após formatar? Baixe em outro aparelho e copie por pendrive, ou use o celular como modem USB.
 
